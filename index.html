@@ -107,6 +107,7 @@ section{padding-bottom:clamp(64px,9vw,120px)}
 .tarjeta img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
 .tarjeta::after{content:"";position:absolute;inset:0;background:var(--blanco);opacity:var(--velo,0);pointer-events:none}
 .tarjeta .solo{font-weight:450;height:100%;display:grid;place-items:center;padding:24px;color:var(--blanco);font-family:"Martian Mono",monospace;text-transform:uppercase;font-size:clamp(20px,2vw,28px);line-height:1.1;text-align:center}
+.tarjeta .dib{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:28px 22px;text-transform:none}.tarjeta .dib .iso{width:100%;height:auto;max-height:62%;overflow:visible}.tarjeta .dib span{font-size:clamp(12px,1.1vw,15px);letter-spacing:.02em;text-align:center;line-height:1.3;opacity:.9}
 .tarjeta.marcada{outline:2px solid var(--aqua);outline-offset:3px}
 .pie-rueda{display:grid;justify-items:center;gap:4px;margin-top:18px;padding:0 var(--m);text-align:center;min-height:68px}
 .pie-rueda .nom{font-weight:600;font-size:19px;line-height:1.25}
@@ -198,10 +199,10 @@ section{padding-bottom:clamp(64px,9vw,120px)}
 .vista.dos .iso{width:46%}
 @keyframes vista{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.vista .iso{animation:none}}
-.vista .iso *{stroke:rgba(255,255,255,.88);stroke-width:.9}
-.vista .iso .c0{fill:#2A4A53}.vista .iso .c1{fill:#1C3740}.vista .iso .c2{fill:#142C33}.vista .iso .p{fill:#3E9C99}.vista .iso .hueco{fill:#3E9C99;fill-opacity:.55}
-.vista .iso .f{stroke:rgba(255,255,255,.42);stroke-width:.6}.vista .iso .g{stroke:rgba(15,34,38,.7)}.vista .iso .pub{fill:#fff;stroke:none}.vista .iso .farol{fill:#F2D58A}
-.vista .iso .asf{fill:#3B5A62;stroke:#3B5A62}.vista .iso .suelo{fill:#18323A}.vista .iso .eje{stroke:rgba(255,255,255,.7)}.vista .iso .cesped{fill:#2F6B66}.vista .iso .copa{fill:#3C7D76}.vista .iso .arena{fill:#4A5A56}
+:is(.vista,.tarjeta) .iso *{stroke:rgba(255,255,255,.88);stroke-width:.9}
+:is(.vista,.tarjeta) .iso .c0{fill:#2A4A53}:is(.vista,.tarjeta) .iso .c1{fill:#1C3740}:is(.vista,.tarjeta) .iso .c2{fill:#142C33}:is(.vista,.tarjeta) .iso .p{fill:#3E9C99}:is(.vista,.tarjeta) .iso .hueco{fill:#3E9C99;fill-opacity:.55}
+:is(.vista,.tarjeta) .iso .f{stroke:rgba(255,255,255,.42);stroke-width:.6}:is(.vista,.tarjeta) .iso .g{stroke:rgba(15,34,38,.7)}:is(.vista,.tarjeta) .iso .pub{fill:#fff;stroke:none}:is(.vista,.tarjeta) .iso .farol{fill:#F2D58A}
+:is(.vista,.tarjeta) .iso .asf{fill:#3B5A62;stroke:#3B5A62}:is(.vista,.tarjeta) .iso .suelo{fill:#18323A}:is(.vista,.tarjeta) .iso .eje{stroke:rgba(255,255,255,.7)}:is(.vista,.tarjeta) .iso .cesped{fill:#2F6B66}:is(.vista,.tarjeta) .iso .copa{fill:#3C7D76}:is(.vista,.tarjeta) .iso .arena{fill:#4A5A56}
 .mapa{position:relative;height:min(86vh,900px,calc(46vw / var(--ar)));aspect-ratio:var(--ar)}
 .mapa svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .mapa path{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
@@ -543,7 +544,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
   /* rueda de proyectos: la activa de frente; las laterales giradas y apiladas; continua, sin final */
   const carril = document.getElementById('carril'), aro = carril.firstElementChild, pie = document.getElementById('pie');
   const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  aro.innerHTML = P.map((p, i) => `<div class="tarjeta" data-i="${i}">${p.img ? `<img src="${p.img}" alt="${esc(p.nombre)}" draggable="false">` : `<div class="solo">${esc(p.nombre)}</div>`}</div>`).join('');
+  aro.innerHTML = P.map((p, i) => `<div class="tarjeta" data-i="${i}">${p.img ? `<img src="${p.img}" alt="${esc(p.nombre)}" draggable="false">` : `<div class="solo dib"></div>`}</div>`).join('');
   const tarjetas = [...aro.children], N = P.length, barra = document.getElementById('barra');
   let pos = 0, activa = -1, anim = 0, cw = 300;
   const ciclo = v => ((v % N) + N) % N, corto = d => ciclo(d + N / 2) - N / 2; // índice dentro del círculo; distancia más corta
@@ -572,6 +573,9 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
       `<li${e.ix.includes(i) ? ' class="on"' : ''}><button type="button" data-i="${e.ix[0]}">${esc(e.nom)}</button></li>`).join('')}</ul></section>`).join('');
   }
   const PROPIO = { madring: 'madring', shakira: 'shakira' }; // proyectos con dibujo propio, aunque compartan recinto
+  /* tarjetas sin foto del propio evento: el dibujo de su recinto y el nombre */
+  tarjetas.forEach((t, i) => { const d = t.querySelector('.dib'); if (!d) return; const p = P[i], r = sedesDe(p)[0];
+    d.innerHTML = (r ? M2F.dibujoGrande(PROPIO[p.id] || r.k) : '') + `<span>${esc(p.nombre.split(',')[0])}</span>`; });
   function verRecinto(rs, p){
     const v = document.getElementById('vista'); if (!v) return;
     v.classList.toggle('dos', rs.length > 1);
