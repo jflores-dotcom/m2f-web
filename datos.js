@@ -3,8 +3,8 @@
 window.M2F = {
   proyectos: [
     { id:"skymas", nombre:"SkyMas", ano:2026, tipo:"Espectáculo de drones", lugar:"Hipódromo de la Zarzuela", fecha:"19 a 23 de diciembre", promotor:"", codigo:"", img:"img/skymas.jpg", personas:21980, fotos:["img/skymas.jpg"] },
-    { id:"mago-yunke", nombre:"Mago Yunke, Hangar 52", ano:2026, tipo:"Espectáculo de magia", lugar:"La Vaguada", promotor:"", codigo:"", img:"img/mago-yunke.jpg", nota:"unas 500 personas al día durante tres meses", fotos:["img/mago-yunke.jpg"] },
-    { id:"bernabeu-sky", nombre:"Bernabéu Skywalk, Cirque du Soleil", ano:2026, tipo:"Azotea y experiencia inmersiva", lugar:"Estadio Santiago Bernabéu", fecha:"noviembre", promotor:"", codigo:"", img:"img/bernabeu-sky.jpg", fotos:["img/bernabeu-sky.jpg"] },
+    { id:"mago-yunke", nombre:"Mago Yunke, Hangar 52", ano:2026, tipo:"Espectáculo de magia", lugar:"La Vaguada", promotor:"", codigo:"", img:"img/mago-yunke.jpg", nota:"unas 500 personas al día durante tres meses", cifra:"Unas 500 personas al día", fotos:["img/mago-yunke.jpg"] },
+    { id:"bernabeu-sky", nombre:"Bernabéu Skywalk, Cirque du Soleil", ano:2026, tipo:"Azotea y experiencia inmersiva", lugar:"Estadio Santiago Bernabéu", fecha:"13 de noviembre de 2026 a 10 de enero de 2027", promotor:"", codigo:"", img:"img/bernabeu-sky.jpg", cifra:"Unas 500 personas al día", fotos:["img/bernabeu-sky.jpg"] },
     { id:"shakira", nombre:"Shakira, Residencia Europea", ano:2026, tipo:"Residencia de conciertos",
       lugar:"Iberdrola Music, Villaverde", promotor:"Live Nation", codigo:"SK_0026", img:"img/shakira.jpg",
       personas:750000, nota:"ciclo de conciertos", ficha:true, fotos:["img/shakira.jpg"] },
@@ -16,16 +16,16 @@ window.M2F = {
       personas:1850000, nota:"oficina técnica del dispositivo extraordinario", ficha:true, fotos:["img/visita-papal.jpg", "img/visita-papal-2.jpg"] },
     { id:"mbfw", nombre:"Mercedes-Benz Fashion Week Madrid", ano:2026, tipo:"Pasarela", lugar:"Universidad Nebrija, campus de Comunicación y Artes", promotor:"", codigo:"", img:"img/mbfw.jpg", fotos:["img/mbfw.jpg"] },
     { id:"droneart", nombre:"DroneArt Show, Harry Potter", ano:2026, tipo:"Espectáculo de drones", lugar:"Hipódromo de la Zarzuela", fecha:"17 y 18 de septiembre", promotor:"", codigo:"", img:"img/droneart.jpg", personas:7360, fotos:["img/droneart.jpg"] },
-    { id:"water-lantern", nombre:"Water Lantern Festival", ano:2026, tipo:"Festival", lugar:"Parque Juan Carlos I", fecha:"18 y 19 de septiembre", promotor:"", codigo:"", img:"img/water-lantern.jpg", fotos:["img/water-lantern.jpg"] },
+    { id:"water-lantern", nombre:"Water Lantern Festival", ano:2026, tipo:"Festival", lugar:"Parque Juan Carlos I", fecha:"18 y 19 de septiembre", promotor:"", codigo:"", img:"img/water-lantern.jpg", personas:9200, fotos:["img/water-lantern.jpg"] },
     { id:"lap57", nombre:"Lap57", ano:2026, tipo:"Evento", lugar:"Universidad Autónoma de Madrid, Cantoblanco", promotor:"", codigo:"", img:"img/lap57.jpg", fotos:["img/lap57.jpg"] },
     { id:"black-coffee", nombre:"Black Coffee", ano:2026, tipo:"Evento musical", lugar:"Universidad Autónoma de Madrid, Cantoblanco", promotor:"", codigo:"", img:"img/black-coffee.jpg", fotos:["img/black-coffee.jpg"] },
-    { id:"ccme", nombre:"Coca-Cola Music Experience", ano:2026, tipo:"Festival", lugar:"Iberdrola Music, Villaverde", promotor:"", codigo:"CC_0026", img:"img/ccme.jpg", fotos:["img/ccme.jpg"] },
-    { id:"mcr", nombre:"My Chemical Romance", ano:2026, tipo:"Concierto", lugar:"Iberdrola Music, Villaverde", promotor:"", codigo:"MCR_0026", img:"img/mcr.jpg", fotos:["img/mcr.jpg"] },
-    { id:"mad-cool", nombre:"Mad Cool Festival", ano:2026, tipo:"Festival", lugar:"Iberdrola Music, Villaverde", promotor:"", codigo:"MC_0026", img:"img/mad-cool.jpg", fotos:["img/mad-cool.jpg"] },
-    { id:"iberdrola-music", nombre:"125 aniversario de Iberdrola", ano:2026, tipo:"Evento", lugar:"Iberdrola Music, Villaverde", promotor:"", codigo:"IM_0026", img:"img/iberdrola-music.jpg", fotos:["img/iberdrola-music.jpg"] },
+    { id:"ccme", nombre:"Coca-Cola Music Experience", ano:2026, tipo:"Festival", lugar:"Iberdrola Music, Villaverde", promotor:"", codigo:"CC_0026", img:"img/ccme.jpg", personas:28000, fotos:["img/ccme.jpg"] },
+    { id:"mcr", nombre:"My Chemical Romance", ano:2026, tipo:"Concierto", lugar:"Iberdrola Music, Villaverde", promotor:"", codigo:"MCR_0026", img:"img/mcr.jpg", personas:38000, fotos:["img/mcr.jpg"] },
+    { id:"mad-cool", nombre:"Mad Cool Festival", ano:2026, tipo:"Festival", lugar:"Iberdrola Music, Villaverde", promotor:"", codigo:"MC_0026", img:"img/mad-cool.jpg", personas:250000, fotos:["img/mad-cool.jpg"] },
+    { id:"iberdrola-music", nombre:"125 aniversario de Iberdrola", ano:2026, tipo:"Evento", lugar:"Iberdrola Music, Villaverde", promotor:"", codigo:"IM_0026", img:"img/iberdrola-music.jpg", personas:30000, fotos:["img/iberdrola-music.jpg"] },
     { id:"camelphat", nombre:"Camelphat", ano:2025, tipo:"Evento musical", lugar:"IFEMA", fecha:"20 de diciembre", promotor:"", codigo:"", img:"img/camelphat.jpg", fotos:["img/camelphat.jpg"] },
     { id:"pulse-of-gaia", nombre:"Pulse of Gaia", ano:2025, tipo:"Festival", lugar:"Universidad Autónoma de Madrid, Cantoblanco", promotor:"", codigo:"", img:"img/pulse-of-gaia.jpg", fotos:["img/pulse-of-gaia.jpg"] },
-    { id:"rbf", nombre:"RBF, Reggaeton Beach Festival", ano:2025, tipo:"Festival", lugar:"Iberdrola Music", fecha:"19 y 20 de julio", promotor:"", codigo:"", img:"img/rbf.jpg", fotos:["img/rbf.jpg"] },
+    { id:"rbf", nombre:"RBF, Reggaeton Beach Festival", ano:2025, tipo:"Festival", lugar:"Iberdrola Music", fecha:"19 y 20 de julio", promotor:"", codigo:"", img:"img/rbf.jpg", cifra:"Más de 40.000 personas", fotos:["img/rbf.jpg"] },
   ]
 };
 
@@ -35,7 +35,8 @@ window.M2F = {
    Iberdrola Music: Shakira 750.000, Mad Cool Festival 250.000, My Chemical Romance 38.000, 125 aniversario de Iberdrola
    30.000, Coca-Cola Music Experience 28.000 (2 jornadas); RBF 2025 >40.000 (vozpopuli.com).
    IFEMA–Valdebebas: MADRING 352.618 (nota oficial, 4 jornadas). Camelphat sin cifra.
-   Bernabéu: Encuentro diocesano de la Visita Papal, +80.000 (dossier M2F). Skywalk sin cifra aún.
+   Bernabéu: Encuentro diocesano de la Visita Papal, +80.000 (dossier M2F). Skywalk: unas 500 al día (cifra de M2F);
+   fechas de bernabeuskybycirquedusoleil.com.
    UAM: festivales del campus de Cantoblanco, 45.000 (3 eventos).
    Parque Juan Carlos I: Water Lantern Festival, 9.200 personas en 2 jornadas.
    Hipódromo de la Zarzuela: 29.340 en los dos shows de drones (SkyMas 21.980, DroneArt 7.360), cifras de M2F.

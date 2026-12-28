@@ -9,7 +9,10 @@
 <meta property="og:title" content="M2F Advisors">
 <meta property="og:description" content="M2F Advisors, ingeniería y consultoría técnica en Madrid: planificación, legalización y dirección técnica de grandes eventos, instalaciones temporales y recintos de pública concurrencia.">
 <meta property="og:url" content="https://m2f.es/">
-<meta property="og:image" content="https://m2f.es/img/logo-m2f-dark.png">
+<meta property="og:image" content="https://m2f.es/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/logo-m2f-dark.png">
 <title>M2F Advisors · Ingeniería y consultoría técnica para eventos en Madrid</title>
 <script>document.documentElement.dataset.portada = new URLSearchParams(location.search).get('portada') || 'eventos';</script>
@@ -23,7 +26,7 @@
    COLOUR blanco y tinta; el aqua del logo en los rótulos de sección y en lo activo.
    TYPE   Martian Mono en todo; el texto corrido, algo más estrecho (wdth 87,5) para que se lea bien.
    LAYOUT centrado y a todo el ancho; cada sección abre con un rótulo de plano: nombre, línea y dato. */
-:root{--cab:84px;--blanco:#FFFFFF;--tinta:#0F2226;--gris:#7A8A8D;--linea:#E3E8E8;--aqua:#3E9C99;--m:clamp(14px,1.6vw,24px)}
+:root{--cab:84px;--blanco:#FFFFFF;--tinta:#0F2226;--gris:#5C6B6E;--linea:#E3E8E8;--aqua:#3E9C99;--m:clamp(14px,1.6vw,24px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--cab) + 4px)}
 body{margin:0;background:var(--blanco);color:var(--tinta);font:400 15px/1.6 "Martian Mono",ui-monospace,monospace;font-stretch:87.5%;-webkit-font-smoothing:antialiased;overflow-x:clip}
@@ -37,13 +40,9 @@ button{font:inherit;color:inherit}
 
 .top{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:var(--cab);padding:0 var(--m);background:var(--blanco)}
 .top img{height:60px;width:auto}
-/* menú: la palabra del medio cae en el eje de la página; las otras dos se apoyan en ella */
-.top nav{display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(16px,3vw,40px)}
-.top nav a{padding-left:.02em}
-.top nav a:first-child{justify-self:end}.top nav a:last-child{justify-self:start}
+.top nav{display:flex;gap:clamp(16px,3vw,40px)}
 .top nav a{text-decoration:none}
 .top nav a:hover{color:var(--aqua)}
-.top .der{justify-self:end;margin-right:-1px}
 
 /* portada: la frase, con marcas de registro en las esquinas */
 .portada{position:relative;min-height:calc(100svh - var(--cab));display:grid;grid-template-rows:auto 1fr auto;padding:12px calc(var(--m) - 7px);text-align:center}
@@ -246,7 +245,7 @@ section{padding-bottom:clamp(64px,9vw,120px)}
 .vista .iso{max-height:34vh}
 }
 @media(max-width:1100px) and (min-width:761px){.pie-fila{height:156px;grid-template-columns:minmax(0,1fr) min(440px,44vw) minmax(0,1fr)}.rec-dib{width:150px}.rec-dat{margin-top:30px}.rec-dat b{font-size:11px}.rec-dat span{font-size:12px}}
-@media(max-width:760px){.pie-fila .rec-dat{margin-top:0;align-self:auto}.pie-fila .rec-dib{margin-top:0;align-self:auto}.pie-fila .rec-dib{width:220px}.pie-fila .pie-rueda{margin:0}.pie-rueda .tip{white-space:normal}.pie-rueda .nom{font-size:15.5px;white-space:normal;overflow:visible;height:2.5em;display:flex;align-items:center;justify-content:center}.pie-fila{grid-template-columns:1fr;justify-items:center;align-content:start;gap:12px;height:300px}.rec-dib,.rec-dat{justify-self:center}.rec-dib{order:2;height:64px}.rec-dat{order:3;justify-items:center}.rec-dat span{padding:0}.plano{grid-template-columns:1fr;padding:32px 0 24px}.plano-txt{padding:0 var(--m)}.vista{width:86%;height:230px;align-items:center;margin:8px auto 0;order:2;justify-self:center}.vista .iso{width:100%;height:100%;max-height:none}.plano-txt,.vista,.mapa,.ahora{grid-column:auto;grid-row:auto}.ahora{position:static;width:auto;max-width:none;margin:0;padding:0 var(--m);order:3;min-height:356px;align-content:start}.sede small{display:none}.sede span{padding:4px 7px 5px}.sede b{font-size:10px}.sede[data-k="hipodromo"] span{left:12px;transform:translateY(-50%);text-align:left}.sede[data-k="ifema"] span{left:-12px;transform:translate(-100%,-50%);text-align:right}.mapa{height:auto;width:100%}.sede b{font-size:9.5px}.sede small{font-size:10px}.sede span{left:11px}.sede.izq span{left:-11px}}
+@media(max-width:760px){.pie-fila .rec-dat{margin-top:0;align-self:auto}.pie-fila .rec-dib{margin-top:0;align-self:auto}.pie-fila .rec-dib{width:220px}.pie-fila .pie-rueda{margin:0}.pie-rueda .tip{white-space:normal}.pie-rueda .nom{font-size:15.5px;white-space:normal;overflow:visible;height:2.5em;display:flex;align-items:center;justify-content:center}.pie-fila{grid-template-columns:1fr;justify-items:center;align-content:start;gap:12px;height:300px}.rec-dib,.rec-dat{justify-self:center}.rec-dib{order:2;height:64px}.rec-dat{order:3;justify-items:center}.rec-dat span{padding:0;text-align:center;text-wrap:balance}.plano{grid-template-columns:1fr;padding:32px 0 24px}.plano-txt{padding:0 var(--m)}.vista{width:86%;height:230px;align-items:center;margin:8px auto 0;order:2;justify-self:center}.vista .iso{width:100%;height:100%;max-height:none}.plano-txt,.vista,.mapa,.ahora{grid-column:auto;grid-row:auto}.ahora{position:static;width:auto;max-width:none;margin:0;padding:0 var(--m);order:3;min-height:356px;align-content:start}.sede small{display:none}.sede span{padding:4px 7px 5px}.sede b{font-size:10px}.sede[data-k="hipodromo"] span{left:12px;transform:translateY(-50%);text-align:left}.sede[data-k="ifema"] span{left:-12px;transform:translate(-100%,-50%);text-align:right}.mapa{height:auto;width:100%}.sede b{font-size:9.5px}.sede small{font-size:10px}.sede span{left:11px}.sede.izq span{left:-11px}}
 @media(max-width:760px){.cuadros{grid-template-columns:repeat(10,minmax(0,1fr))}.rec{grid-template-columns:minmax(0,1fr);gap:6px}.rec .pe{justify-self:start;text-align:left}}
 .flota{position:fixed;z-index:8;left:0;top:0;width:clamp(160px,16vw,240px);aspect-ratio:4/5;border-radius:8px;overflow:hidden;pointer-events:none;opacity:0;transition:opacity .2s;background:var(--tinta)}
 .flota.on{opacity:1}
@@ -258,7 +257,7 @@ section{padding-bottom:clamp(64px,9vw,120px)}
 .firma .t{font-size:clamp(17px,1.5vw,20px);line-height:1.55}
 .firma .t p+p{margin-top:16px}
 .firma ul{list-style:none;margin:0;padding:0}
-.firma li{font-weight:450;font-family:"Martian Mono",monospace;text-transform:uppercase;font-size:clamp(20px,2.2vw,30px);line-height:1.15;padding:10px 0;border-bottom:1px solid var(--linea);letter-spacing:-.01em}
+.firma li{font-weight:400;font-family:"Martian Mono",monospace;font-size:clamp(17px,1.5vw,21px);line-height:1.3;padding:12px 0;border-bottom:1px solid var(--linea);letter-spacing:-.01em}
 .firma li:first-child{border-top:1px solid var(--tinta)}
 .firma li small{display:block;margin-top:4px;font-family:inherit;font-size:14px;letter-spacing:0;text-transform:none;color:var(--gris)}
 @media(max-width:760px){.firma{grid-template-columns:1fr}}
@@ -283,28 +282,32 @@ section{padding-bottom:clamp(64px,9vw,120px)}
 .ct-c p a{border-bottom:1.5px solid var(--tinta)}
 /* tu proyecto: situaciones, tras los proyectos */
 .casos{padding:clamp(28px,4vw,56px) var(--m) 0}
-.casos h2{margin:0 0 clamp(24px,3vw,40px);max-width:20ch;font-family:"Martian Mono",monospace;font-weight:500;font-stretch:87.5%;text-transform:uppercase;font-size:clamp(26px,3.4vw,48px);line-height:1.05;letter-spacing:-.02em}
+.casos h2{margin:0 0 clamp(24px,3vw,40px);max-width:20ch;font-family:"Martian Mono",monospace;font-weight:500;font-stretch:87.5%;text-transform:uppercase;font-size:clamp(26px,3.4vw,48px);line-height:1.18;letter-spacing:-.02em}
 .casos ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(18px,2.4vw,36px)}
 .casos li{border-top:1.5px solid var(--tinta);padding:14px 0 0}
-.casos li b{display:block;font-weight:450;font-family:"Martian Mono",monospace;text-transform:uppercase;font-size:clamp(17px,1.5vw,21px);line-height:1.15;letter-spacing:-.01em;margin-bottom:12px}
-.casos li p{margin:0;color:var(--gris);font-size:15px;line-height:1.5}
+.casos li b{display:block;font-weight:600;font-family:"Martian Mono",monospace;font-size:clamp(17px,1.4vw,20px);line-height:1.25;letter-spacing:-.01em;margin-bottom:12px}
+.casos li p{margin:0;text-align:left;hyphens:none;-webkit-hyphens:none;color:var(--gris);font-size:15px;line-height:1.5}
 .casos .otro{margin:clamp(28px,3.5vw,48px) 0 0;font-size:clamp(17px,1.5vw,20px)}
 .casos .otro a{color:inherit;text-decoration:none;border-bottom:1.5px solid var(--tinta)}
 .casos .otro a:hover{color:var(--aqua);border-color:var(--aqua)}
 @media(max-width:1000px){.casos ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(18px,2.4vw,36px)}}
 @media(max-width:600px){.casos ul{grid-template-columns:1fr}}
+@media(max-width:760px){.fila-cab p,.firma .t p{text-align:left;hyphens:none;-webkit-hyphens:none}
+/* el río y las carreteras no pasan por encima del texto */
+.mapa svg{overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 9%);mask-image:linear-gradient(transparent,#000 9%)}}
 /* contacto: pide el caso */
 .ct-d{display:grid;justify-items:center;gap:18px;padding:clamp(56px,10vh,120px) 0 clamp(40px,6vh,72px);text-align:center}
 .ct-d h2{margin:0;font-family:"Martian Mono",monospace;font-weight:500;font-stretch:87.5%;text-transform:uppercase;font-size:clamp(26px,3.4vw,48px);line-height:1.05;letter-spacing:-.02em}
-.ct-d p{margin:0;max-width:46ch;text-align:center;font-size:clamp(17px,1.5vw,20px);line-height:1.5;hyphens:none}
-.ct-d .boton{display:inline-block;margin-top:8px;padding:14px 26px;border-radius:999px;background:var(--tinta);color:var(--blanco);font-family:"Martian Mono",monospace;font-weight:500;font-size:13px;text-transform:uppercase;letter-spacing:.02em}
+.ct-d p span{display:block;text-wrap:balance}
+.ct-d p{margin:0;max-width:60ch;text-align:center;font-size:clamp(17px,1.5vw,20px);line-height:1.5;hyphens:none}
+.ct-d .boton{display:inline-block;margin-top:8px;padding:14px 26px;border-radius:10px;background:var(--tinta);color:var(--blanco);font-family:"Martian Mono",monospace;font-weight:500;font-size:13px;text-transform:uppercase;letter-spacing:.02em}
 .ct-d .boton:hover{background:var(--aqua);color:var(--blanco)}
 .ct-d .boton:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
 .ct-d .mail{color:var(--gris)}
 footer{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:end;padding:28px var(--m) 24px}
 footer span:nth-child(2){padding-left:.02em}
 footer>span:nth-child(3){justify-self:end;margin-right:-1px}
-@media(max-width:760px){footer{grid-template-columns:1fr;justify-items:center}footer>span:nth-child(3){justify-self:center;margin:0}.top nav{gap:14px}.top img{height:52px}.top .der{visibility:hidden}.fila-cab{flex-direction:column;align-items:flex-start}}
+@media(max-width:760px){footer{grid-template-columns:1fr;justify-items:center}footer>span:nth-child(3){justify-self:center;margin:0}.top{grid-template-columns:auto 1fr}.top nav{gap:clamp(8px,2.9vw,14px);justify-content:flex-end;font-size:clamp(9.5px,2.75vw,11.5px);white-space:nowrap}.top img{height:52px}.fila-cab{flex-direction:column;align-items:flex-start}}
 /* variantes de portada para revisar (?portada=2, 3, 4) */
 body[data-portada="2"] .portada{min-height:auto;padding:clamp(64px,13vh,150px) var(--m) clamp(56px,9vh,110px)}
 body[data-portada="2"] .portada .ir{display:none}
@@ -348,8 +351,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 
 <header class="top">
   <a href="#inicio" aria-label="M2F Advisors, inicio"><img src="img/logo-m2f-dark.png" alt="M2F Advisors"></a>
-  <nav class="rot"><a href="#proyectos">Proyectos</a><a href="#firma">La firma</a><a href="#contacto">Contacto</a></nav>
-  <span class="rot der">Madrid</span>
+  <nav class="rot"><a href="#proyectos">Proyectos</a><a href="#tu-proyecto">Tu proyecto</a><a href="#firma">La firma</a><a href="#contacto">Contacto</a></nav>
 </header>
 
 <main>
@@ -438,13 +440,14 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
   <span>hola@m2f.es</span>
 </footer>
 
-<script src="datos.js?v=1796940000"></script>
+<script src="datos.js?v=1798460000"></script>
 <script src="mapa.js?v=1796826000"></script>
 <script src="recintos.js?v=1796826000"></script>
 <script>
 {
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const TODOS = window.M2F.proyectos, P = TODOS.filter(p => p.carril !== false), conF = () => false; // sin fichas por proyecto
+  const TODOS = window.M2F.proyectos, ORDEN = ['madring', 'visita-papal', 'iberdrola-music', 'ccme', 'lap57', 'black-coffee', 'mcr', 'shakira', 'mad-cool', 'bernabeu-sky', 'skymas', 'mago-yunke', 'mbfw', 'droneart', 'water-lantern', 'pulse-of-gaia', 'camelphat', 'rbf'], // la rueda abre con MADRING; es circular: las fotos con menos calidad quedan lejos del principio
+    puesto = p => (ORDEN.indexOf(p.id) + 1) || 99, P = TODOS.filter(p => p.carril !== false).sort((a, b) => puesto(a) - puesto(b)), conF = () => false; // sin fichas por proyecto
   const REC = window.M2F.recintos, COL = ['var(--tinta)', 'var(--aqua)', 'var(--gris)', '#BFCBCC', '#9FB0B2', '#9FB0B2', '#9FB0B2', '#9FB0B2', '#9FB0B2'];
   const base = n => n.split('|')[0], sedesDe = p => REC.filter(r => r.proyectos.some(x => base(x) === p.nombre.split(',')[0]));
   const miles = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
@@ -520,14 +523,14 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
       const imgs = FRAMES.map(fr => { const im = new Image(); im.src = fr.src.replace('img/', 'img/ola/'); return im; }); // miniaturas ligeras solo para la intro
       await Promise.race([Promise.all(imgs.map(im => im.decode().catch(() => {}))), espera(2500)]);
       const W = G.r.width, H = G.r.height, n = FRAMES.length, estrecha = W < 700;
-      const ancho = estrecha ? W * .15 : Math.min(W * .075, 130), alto = ancho * .72; // todas iguales: la ola se lee por la forma, no por el tamaño
-      const mar = ancho * .55, A = estrecha ? Math.min(H * .24, W * .55) : H * .27, vivos = [];
+      const ancho = estrecha ? W * .19 : Math.min(W * .118, 180), alto = ancho * .72; // todas iguales: la ola se lee por la forma, no por el tamaño
+      const mar = ancho * .55, A = Math.min(estrecha ? W * .36 : H * .36, (H - alto) / 2 - 6), vivos = [];
       for (let i = 0; i < n && !cancelar; i++) {
         const p = FRAMES[i].p, im = imgs[i];
         if (!im.complete || !im.naturalWidth) await Promise.race([im.decode().catch(() => {}), espera(400)]);
         if (!im.naturalWidth) continue;
         const t = i / (n - 1);
-        const x = mar + (W - 2 * mar) * t, y = G.filaY - A * Math.sin(t * Math.PI * 2); // ola: una onda completa de izquierda a derecha
+        const x = mar + (W - 2 * mar) * t, y = H / 2 - A * Math.sin(t * Math.PI * 2); // ola: una onda completa de izquierda a derecha
         const cx = Math.min(W - ancho / 2, Math.max(ancho / 2, x)), cy = Math.min(H - alto / 2, Math.max(alto / 2, y));
         const f = document.createElement('figure'); f.className = 'foto';
         f.style.cssText = `left:${cx.toFixed(0)}px;top:${cy.toFixed(0)}px;width:${ancho.toFixed(0)}px;height:${alto.toFixed(0)}px;z-index:${i + 1}`;
@@ -563,7 +566,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
   };
   const CUERPO = 'Qué es (evento, local, recinto…):\n\nDónde:\n\nFecha prevista:\n\nCuántas personas, más o menos:\n';
   const ESCRIBIR = 'mailto:hola@m2f.es?subject=' + encodeURIComponent('Mi proyecto') + '&body=' + encodeURIComponent(CUERPO);
-  CONTACTOS.d = `<div class="ct-d"><h2>¿Tienes una idea?</h2><p>Escríbenos con lo que tengas: qué es, dónde y cuándo. Te respondemos con lo que necesitas y los plazos.</p><a class="boton" href="${ESCRIBIR}">Escribirnos</a><a class="mail" href="mailto:hola@m2f.es">hola@m2f.es</a><span class="rot">${DIR}</span></div>`;
+  CONTACTOS.d = `<div class="ct-d"><h2>¿Tienes una idea?</h2><p><span>Escríbenos con lo que tengas: qué es, dónde y cuándo.</span> <span>Te respondemos con lo que necesitas y los plazos.</span></p><a class="boton" href="${ESCRIBIR}">Escríbenos</a><a class="mail" href="mailto:hola@m2f.es">hola@m2f.es</a><span class="rot">${DIR}</span></div>`;
   document.querySelector('.contacto').innerHTML = CONTACTOS.d;
 
   /* portada: la frase entra palabra a palabra, una sola vez */
@@ -598,7 +601,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
     return { nom: et || P[ix[0]?.[1]]?.nombre.split(',')[0] || n, ix: ix.map(x => x[1]), anos: [...new Set(ix.map(x => x[0].ano))].sort() }; }).filter(e => e.ix.length);
   function listar(rs, i){
     const ah = document.getElementById('ahora'); if (!ah) return;
-    ah.innerHTML = rs.map(r => `<section><h3>${esc(r.nombre)}<small>${r.personas ? miles(r.personas) + ' personas' : 'Sin cifra publicada'}</small></h3><ul>${eventosDe(r).map(e =>
+    ah.innerHTML = rs.map(r => `<section><h3>${esc(r.nombre)}${r.personas ? `<small>${miles(r.personas)} personas</small>` : ''}</h3><ul>${eventosDe(r).map(e =>
       `<li${e.ix.includes(i) ? ' class="on"' : ''}><button type="button" data-i="${e.ix[0]}">${esc(e.nom)}</button></li>`).join('')}</ul></section>`).join('');
   }
   const PROPIO = { madring: 'madring', shakira: 'shakira' }; // proyectos con dibujo propio, aunque compartan recinto
@@ -610,13 +613,16 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
     v.classList.toggle('dos', rs.length > 1);
     v.innerHTML = rs.map(r => M2F.dibujoGrande(p && PROPIO[p.id] ? PROPIO[p.id] : r.k)).join('');
   }
+  /* cada tarjeta lleva la cifra y la fecha de su evento; la del recinto entero solo sale en el plano */
+  const cifraDe = p => p.cifra || (p.personas ? miles(p.personas) + ' personas' : '');
+  const fechaDe = p => !p.fecha ? String(p.ano) : /\d{4}/.test(p.fecha) ? p.fecha : p.fecha + ' de ' + p.ano;
   function rotular(i){
     const p = P[i];
     pie.innerHTML = `<span class="nom">${esc(p.nombre)}</span><span class="tip">${esc(p.tipo)}</span>${conF(p) ? `<button type="button" class="mas" data-f="${p.id}">Ver ficha</button>` : '<span class="mas hueco" aria-hidden="true">Ver ficha</span>'}`;
     barra.style.width = ((i + 1) / N * 100) + '%';
     const ss = sedesDe(p);
     document.getElementById('rec-dib').innerHTML = ss.map(r => M2F.dibujo(PROPIO[p.id] || r.k)).join('');
-    document.getElementById('rec-dat').innerHTML = ss.map(r => `<b style="--c:var(--aqua)">${esc(r.nombre)}</b><span>${r.personas ? miles(r.personas) + ' personas' : 'Sin cifra publicada'}</span>`).join('');
+    document.getElementById('rec-dat').innerHTML = ss.map(r => `<b style="--c:var(--aqua)">${esc(r.nombre)}</b>`).join('') + [cifraDe(p), fechaDe(p)].filter(Boolean).map(t => `<span>${esc(t)}</span>`).join('');
     let vis = ss;
     if (fijo) { const f = ss.find(r => r.k === fijo); if (f) { vis = [f]; fijo = null; } }
     if (window.encender) encender(vis.map(r => r.k));
