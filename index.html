@@ -80,7 +80,7 @@ body[data-esquinas="ninguna"] .marca{visibility:hidden}
 
 
 /* rótulo de sección, como el de un plano: nombre, línea y un dato */
-.seccion{position:sticky;top:calc(var(--cab) - 1px);z-index:4;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:12px var(--m);background:var(--blanco)}
+.seccion{position:sticky;top:calc(var(--cab) - 1px);z-index:4;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px;padding:12px var(--m);background:var(--blanco)}
 .seccion b{font-weight:500;display:flex;align-items:center;gap:10px}
 .seccion b::before{content:"";width:9px;height:9px;background:var(--aqua)}
 .seccion i{height:1.5px;background:var(--tinta)}
@@ -281,6 +281,26 @@ section{padding-bottom:clamp(64px,9vw,120px)}
 .ct-c{display:grid;justify-items:center;gap:14px;padding:clamp(56px,10vh,120px) 0 clamp(40px,6vh,72px);text-align:center}
 .ct-c p{text-align:center;font-size:clamp(22px,2.4vw,34px);line-height:1.3;hyphens:none}
 .ct-c p a{border-bottom:1.5px solid var(--tinta)}
+/* tu proyecto: situaciones, tras los proyectos */
+.casos{padding:clamp(28px,4vw,56px) var(--m) 0}
+.casos h2{margin:0 0 clamp(24px,3vw,40px);max-width:20ch;font-family:"Martian Mono",monospace;font-weight:500;font-stretch:87.5%;text-transform:uppercase;font-size:clamp(26px,3.4vw,48px);line-height:1.05;letter-spacing:-.02em}
+.casos ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(18px,2.4vw,36px)}
+.casos li{border-top:1.5px solid var(--tinta);padding:14px 0 0}
+.casos li b{display:block;font-weight:450;font-family:"Martian Mono",monospace;text-transform:uppercase;font-size:clamp(17px,1.5vw,21px);line-height:1.15;letter-spacing:-.01em;margin-bottom:12px}
+.casos li p{margin:0;color:var(--gris);font-size:15px;line-height:1.5}
+.casos .otro{margin:clamp(28px,3.5vw,48px) 0 0;font-size:clamp(17px,1.5vw,20px)}
+.casos .otro a{color:inherit;text-decoration:none;border-bottom:1.5px solid var(--tinta)}
+.casos .otro a:hover{color:var(--aqua);border-color:var(--aqua)}
+@media(max-width:1000px){.casos ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(18px,2.4vw,36px)}}
+@media(max-width:600px){.casos ul{grid-template-columns:1fr}}
+/* contacto: pide el caso */
+.ct-d{display:grid;justify-items:center;gap:18px;padding:clamp(56px,10vh,120px) 0 clamp(40px,6vh,72px);text-align:center}
+.ct-d h2{margin:0;font-family:"Martian Mono",monospace;font-weight:500;font-stretch:87.5%;text-transform:uppercase;font-size:clamp(26px,3.4vw,48px);line-height:1.05;letter-spacing:-.02em}
+.ct-d p{margin:0;max-width:46ch;text-align:center;font-size:clamp(17px,1.5vw,20px);line-height:1.5;hyphens:none}
+.ct-d .boton{display:inline-block;margin-top:8px;padding:14px 26px;border-radius:999px;background:var(--tinta);color:var(--blanco);font-family:"Martian Mono",monospace;font-weight:500;font-size:13px;text-transform:uppercase;letter-spacing:.02em}
+.ct-d .boton:hover{background:var(--aqua);color:var(--blanco)}
+.ct-d .boton:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+.ct-d .mail{color:var(--gris)}
 footer{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:end;padding:28px var(--m) 24px}
 footer span:nth-child(2){padding-left:.02em}
 footer>span:nth-child(3){justify-self:end;margin-right:-1px}
@@ -322,10 +342,6 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 #logoVuela.ve{clip-path:inset(0 0 0 0);transition:clip-path .9s cubic-bezier(.6,.05,.3,1)}
 .eje .lema{transition:opacity .15s}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ficha{transition:none}}
-.creditos{grid-column:1/-1;text-transform:none;letter-spacing:0;justify-self:stretch}
-.creditos summary{cursor:pointer;text-transform:uppercase;letter-spacing:inherit;list-style:none}.creditos summary::-webkit-details-marker{display:none}
-.creditos ol{margin:14px 0 0;padding:0;list-style:none;columns:2 340px;column-gap:40px;font-size:12px;line-height:1.5;color:var(--gris)}
-.creditos li{break-inside:avoid;margin-bottom:4px}.creditos a{color:inherit}
 </style>
 </head>
 <body data-esquinas="escuadra">
@@ -344,7 +360,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 </div>
 
 <section id="proyectos">
-  <div class="seccion rot"><b>Proyectos</b><i></i><span>Una selección</span></div>
+  <div class="seccion rot"><b>Proyectos</b><i></i></div>
   <div class="fila-cab">
     <p>La licencia es la última pieza. Antes hay una estrategia, un análisis, un proyecto que defender y un equipo que coordinar. Nosotros llevamos todas las piezas, de la primera reunión al último día de funcionamiento.</p>
     <div class="flechas"><button type="button" id="atras" aria-label="Proyectos anteriores">←</button><button type="button" id="alante" aria-label="Proyectos siguientes">→</button></div>
@@ -354,8 +370,22 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
   <div class="progreso" aria-hidden="true"><i id="barra"></i></div>
 </section>
 
+<section id="tu-proyecto">
+  <div class="seccion rot"><b>Tu proyecto</b><i></i></div>
+  <div class="casos">
+    <h2>Cuéntanos qué tienes entre manos.</h2>
+    <ul>
+      <li><b>Un evento o un festival</b><p>Grande o pequeño, en un recinto o en la calle. Preparamos el proyecto de actividad y el plan de autoprotección, y lo tramitamos hasta tener la licencia.</p></li>
+      <li><b>Un local, un restaurante o un teatro</b><p>Si abres, cambias de actividad o reformas, te decimos qué licencia necesitas y la conseguimos.</p></li>
+      <li><b>Un recinto o un espacio para eventos</b><p>Dejamos el espacio preparado y documentado para que cada evento que entre lo tenga más fácil.</p></li>
+      <li><b>Un edificio o una promoción</b><p>Licencias de obra y de actividad, y dirección facultativa.</p></li>
+    </ul>
+    <p class="otro">¿No sabes en cuál encaja lo tuyo? <a href="#contacto">Escríbenos igualmente.</a></p>
+  </div>
+</section>
+
 <section id="personas">
-  <div class="seccion rot"><b>Personas</b><i></i><span>Asistentes</span></div>
+  <div class="seccion rot"><b>Personas</b><i></i></div>
   <div class="cifra">
     <p class="num" id="num" aria-label="Más de 3.400.000">+3.400.000</p>
     <p class="lema">personas han pasado por eventos con proyecto de M2F en Madrid.</p>
@@ -366,7 +396,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 </section>
 
 <section id="recintos">
-  <div class="seccion rot"><b>Recintos</b><i></i><span>Madrid</span></div>
+  <div class="seccion rot"><b>Recintos</b><i></i></div>
   <div class="plano">
     <div class="plano-txt">
       <h2>Todo Madrid.</h2>
@@ -379,7 +409,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 </section>
 
 <section id="firma">
-  <div class="seccion rot"><b>La firma</b><i></i><span>Madrid</span></div>
+  <div class="seccion rot"><b>La firma</b><i></i></div>
   <div class="firma">
     <div class="t">
       <p>M2F Advisors es una asesoría técnica de Madrid. Redacta los proyectos, los planes de autoprotección y la documentación que exigen las administraciones para autorizar un evento, un recinto temporal o un establecimiento, y la tramita hasta obtener la licencia.</p>
@@ -397,7 +427,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 </section>
 
 <section id="contacto" style="padding-bottom:clamp(40px,6vw,80px)">
-  <div class="seccion rot"><b>Contacto</b><i></i><span>Pozuelo de Alarcón</span></div>
+  <div class="seccion rot"><b>Contacto</b><i></i></div>
   <div class="contacto"></div>
 </section>
 </main>
@@ -406,17 +436,16 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
   <span>M2F Advisors</span>
   <span>Esta web no usa cookies</span>
   <span>hola@m2f.es</span>
-  <details class="creditos"><summary>Créditos de las fotografías</summary><ol id="creditos"></ol></details>
 </footer>
 
-<script src="datos.js?v=1796826000"></script>
+<script src="datos.js?v=1796940000"></script>
 <script src="mapa.js?v=1796826000"></script>
 <script src="recintos.js?v=1796826000"></script>
 <script>
 {
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const TODOS = window.M2F.proyectos, P = TODOS.filter(p => p.carril !== false), conF = () => false; // sin fichas por proyecto
-  const REC = window.M2F.recintos, COL = ['var(--tinta)', 'var(--aqua)', 'var(--gris)', '#BFCBCC', '#9FB0B2', '#9FB0B2', '#9FB0B2', '#9FB0B2'];
+  const REC = window.M2F.recintos, COL = ['var(--tinta)', 'var(--aqua)', 'var(--gris)', '#BFCBCC', '#9FB0B2', '#9FB0B2', '#9FB0B2', '#9FB0B2', '#9FB0B2'];
   const base = n => n.split('|')[0], sedesDe = p => REC.filter(r => r.proyectos.some(x => base(x) === p.nombre.split(',')[0]));
   const miles = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 
@@ -515,9 +544,6 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
   }
 
 
-  /* créditos de las fotografías (licencias libres: autor y licencia, como piden CC BY y CC BY-SA) */
-  document.getElementById('creditos').innerHTML = (M2F.creditos || []).map(c => `<li>${esc(c.f.replace(/\.jpg$/, ''))}: <a href="${esc(c.u)}" rel="noopener" target="_blank">${esc(c.a)}</a>, <a href="${esc(c.lu)}" rel="noopener license" target="_blank">${esc(c.l)}</a></li>`).join('');
-
   /* La firma y Contacto: propuestas (solo para revisar: ?firma=a…c, ?contacto=a…c) */
   const qs = new URLSearchParams(location.search);
   const FASES = [['Estrategia de tramitación'], ['Análisis y viabilidad'], ['Coordinación sectorial'], ['Redacción y seguimiento del proyecto'], ['Relación institucional'], ['Licencias'], ['Dirección facultativa'], ['Funcionamiento']];
@@ -535,7 +561,10 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
     b: `<div class="ct-b"><div><span class="rot">Correo</span><b><a href="mailto:hola@m2f.es">hola@m2f.es</a></b></div><div><span class="rot">Oficina</span><b>${DIR}</b></div><div><span class="rot">Ámbito</span><b>Toda España</b></div></div>`,
     c: `<div class="ct-c"><p>${esc(IDEA)}<a href="mailto:hola@m2f.es">hola@m2f.es</a></p><span class="rot">${DIR}</span></div>`
   };
-  document.querySelector('.contacto').innerHTML = CONTACTOS.c;
+  const CUERPO = 'Qué es (evento, local, recinto…):\n\nDónde:\n\nFecha prevista:\n\nCuántas personas, más o menos:\n';
+  const ESCRIBIR = 'mailto:hola@m2f.es?subject=' + encodeURIComponent('Mi proyecto') + '&body=' + encodeURIComponent(CUERPO);
+  CONTACTOS.d = `<div class="ct-d"><h2>¿Qué quieres hacer?</h2><p>Cuéntanos qué es, dónde y para cuándo. Con eso te decimos qué papeles hacen falta y cuánto tiempo lleva.</p><a class="boton" href="${ESCRIBIR}">Escribirnos</a><a class="mail" href="mailto:hola@m2f.es">hola@m2f.es</a><span class="rot">${DIR}</span></div>`;
+  document.querySelector('.contacto').innerHTML = CONTACTOS.d;
 
   /* portada: la frase entra palabra a palabra, una sola vez */
   const pal = h1.textContent.trim().split(/[ \t\n]+/);
@@ -675,7 +704,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
   mapa.innerHTML = `<svg viewBox="${VX.toFixed(1)} ${VY.toFixed(1)} ${VW.toFixed(1)} ${VH.toFixed(1)}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <path class="ter" d="${C.ter}"/><path class="pri" d="${C.pri}"/><path class="aut" d="${C.aut}"/>
       <path class="rio" d="${ruta(MAPA.rio)}"/><path class="ani" d="${C.ani}"/><path class="borde" d="${ruta(MAPA.borde)}Z"/></svg>` +
-    REC.map((r, i) => `<button type="button" class="sede ${({ hipodromo: 'arrd', nebrija: 'izq', iberdrola: 'izq', ifema: 'arr', juancarlos: 'arrd' })[r.k] || 'der'}" data-k="${r.k}" style="left:${((mx(r.lon) - VX) / VW * 100).toFixed(2)}%;top:${((my(r.lat) - VY) / VH * 100).toFixed(2)}%" aria-label="${esc(r.nombre)}"><i></i><span><b>${esc(r.corto)}</b>${r.personas ? `<small>${miles(r.personas)} personas</small>` : ''}</span></button>`).join('');
+    REC.map((r, i) => `<button type="button" class="sede ${({ hipodromo: 'izq', vaguada: 'arr', nebrija: 'izq', iberdrola: 'izq', ifema: 'arr', juancarlos: 'arrd' })[r.k] || 'der'}" data-k="${r.k}" style="left:${((mx(r.lon) - VX) / VW * 100).toFixed(2)}%;top:${((my(r.lat) - VY) / VH * 100).toFixed(2)}%" aria-label="${esc(r.nombre)}"><i></i><span><b>${esc(r.corto)}</b>${r.personas ? `<small>${miles(r.personas)} personas</small>` : ''}</span></button>`).join('');
   document.getElementById('plano-sub').innerHTML = `De Cantoblanco a Villaverde y de la Zarzuela a Valdebebas. <b>${REC.length} recintos</b> y <b>más de ${miles(Math.floor(REC.reduce((s, r) => s + (r.personas || 0), 0) / 1e5) * 1e5)} personas</b> en eventos con proyecto de M2F.`;
   /* si una etiqueta a la derecha de su punto se sale del panel, pasa al lado izquierdo */
   function encajarEtiquetas(){
