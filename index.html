@@ -333,7 +333,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 <header class="top">
   <a href="#inicio" aria-label="M2F Advisors, inicio"><img src="img/logo-m2f-dark.png" alt="M2F Advisors"></a>
   <nav class="rot"><a href="#proyectos">Proyectos</a><a href="#firma">La firma</a><a href="#contacto">Contacto</a></nav>
-  <span class="rot der">Madrid, desde 2024</span>
+  <span class="rot der">Madrid</span>
 </header>
 
 <main>
@@ -355,7 +355,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 </section>
 
 <section id="personas">
-  <div class="seccion rot"><b>Personas</b><i></i><span>Desde 2024</span></div>
+  <div class="seccion rot"><b>Personas</b><i></i><span>Asistentes</span></div>
   <div class="cifra">
     <p class="num" id="num" aria-label="Más de 3.400.000">+3.400.000</p>
     <p class="lema">personas han pasado por eventos con proyecto de M2F en Madrid.</p>
@@ -379,10 +379,10 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 </section>
 
 <section id="firma">
-  <div class="seccion rot"><b>La firma</b><i></i><span>Madrid, 2024</span></div>
+  <div class="seccion rot"><b>La firma</b><i></i><span>Madrid</span></div>
   <div class="firma">
     <div class="t">
-      <p>M2F Advisors es una asesoría técnica fundada en Madrid en 2024. Redacta los proyectos, los planes de autoprotección y la documentación que exigen las administraciones para autorizar un evento, un recinto temporal o un establecimiento, y la tramita hasta obtener la licencia.</p>
+      <p>M2F Advisors es una asesoría técnica de Madrid. Redacta los proyectos, los planes de autoprotección y la documentación que exigen las administraciones para autorizar un evento, un recinto temporal o un establecimiento, y la tramita hasta obtener la licencia.</p>
       <p>Trabaja para promotores de eventos, operadores de espacios, promotoras inmobiliarias e instituciones.</p>
     </div>
     <ul>
@@ -403,7 +403,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 </main>
 
 <footer class="rot">
-  <span>M2F Advisors 2026</span>
+  <span>M2F Advisors</span>
   <span>Esta web no usa cookies</span>
   <span>hola@m2f.es</span>
   <details class="creditos"><summary>Créditos de las fotografías</summary><ol id="creditos"></ol></details>
@@ -432,7 +432,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 
   if (h1.textContent.length > 60) h1.classList.add('larga');
 
-  /* portada "eventos": pasan los proyectos (2024 → hoy) en una ola horizontal y se cierran en el logo.
+  /* portada "eventos": pasan los proyectos por orden en una ola horizontal y se cierran en el logo.
      Al bajar, el logo viaja a la cabecera y aparece la frase. Un solo logo en pantalla en todo momento. */
   if (V === 'eventos') {
     const portada = document.querySelector('.portada'), pin = document.createElement('div'); pin.className = 'pin';
