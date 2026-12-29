@@ -446,7 +446,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 <script>
 {
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const TODOS = window.M2F.proyectos, ORDEN = ['madring', 'visita-papal', 'iberdrola-music', 'ccme', 'lap57', 'black-coffee', 'mcr', 'shakira', 'mad-cool', 'bernabeu-sky', 'skymas', 'mago-yunke', 'mbfw', 'droneart', 'water-lantern', 'pulse-of-gaia', 'camelphat', 'rbf'], // la rueda abre con MADRING; es circular: las fotos con menos calidad quedan lejos del principio
+  const TODOS = window.M2F.proyectos, ORDEN = ['madring', 'visita-papal', 'iberdrola-music', 'ccme', 'mad-cool', 'lap57', 'black-coffee', 'mcr', 'shakira', 'bernabeu-sky', 'skymas', 'mago-yunke', 'mbfw', 'droneart', 'water-lantern', 'pulse-of-gaia', 'camelphat', 'rbf'], // la rueda abre con MADRING; es circular: las fotos con menos calidad quedan lejos del principio
     puesto = p => (ORDEN.indexOf(p.id) + 1) || 99, P = TODOS.filter(p => p.carril !== false).sort((a, b) => puesto(a) - puesto(b)), conF = () => false; // sin fichas por proyecto
   const REC = window.M2F.recintos, COL = ['var(--tinta)', 'var(--aqua)', 'var(--gris)', '#BFCBCC', '#9FB0B2', '#9FB0B2', '#9FB0B2', '#9FB0B2', '#9FB0B2'];
   const base = n => n.split('|')[0], sedesDe = p => REC.filter(r => r.proyectos.some(x => base(x) === p.nombre.split(',')[0]));
