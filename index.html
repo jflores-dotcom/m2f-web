@@ -415,7 +415,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 <section id="personas">
   <div class="seccion rot"><b>Personas</b><i></i></div>
   <div class="cifra">
-    <p class="num" id="num" aria-label="Más de 3.400.000">+3.400.000</p>
+    <p class="num" id="num" aria-label="Más de 3.300.000">+3.300.000</p>
     <p class="lema">personas han pasado por eventos con proyecto de M2F en Madrid.</p>
     <div class="cuadros" id="cuadros" aria-hidden="true"></div>
   </div>
@@ -714,7 +714,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
   addEventListener('resize', pintar); pintar();
 
   /* personas: la cifra cuenta hacia arriba y los cuadrados se llenan, una sola vez, al llegar */
-  const TOTAL = REC.reduce((s, r) => s + (r.personas || 0), 0), CIEN = 100000, NC = Math.floor(TOTAL / CIEN);
+  const TOTAL = 3300000 /* la cifra del vídeo de M2F; la suma de recintos da algo más */, CIEN = 100000, NC = Math.floor(TOTAL / CIEN);
   const reparto = REC.map((r, i) => ({ i, e: (r.personas || 0) / CIEN })); // restos mayores, para que sumen NC
   reparto.forEach(x => x.n = Math.floor(x.e));
   [...reparto].sort((a, b) => (b.e - b.n) - (a.e - a.n)).slice(0, NC - reparto.reduce((s, x) => s + x.n, 0)).forEach(x => x.n++);
@@ -746,7 +746,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
       <path class="ter" d="${C.ter}"/><path class="pri" d="${C.pri}"/><path class="aut" d="${C.aut}"/>
       <path class="rio" d="${ruta(MAPA.rio)}"/><path class="ani" d="${C.ani}"/><path class="borde" d="${ruta(MAPA.borde)}Z"/></svg>` +
     REC.map((r, i) => `<button type="button" class="sede ${({ hipodromo: 'izq', vaguada: 'arr', nebrija: 'izq', iberdrola: 'izq', ifema: 'arr', juancarlos: 'arrd' })[r.k] || 'der'}" data-k="${r.k}" style="left:${((mx(r.lon) - VX) / VW * 100).toFixed(2)}%;top:${((my(r.lat) - VY) / VH * 100).toFixed(2)}%" aria-label="${esc(r.nombre)}"><i></i><span><b>${esc(r.corto)}</b>${r.personas ? `<small>${miles(r.personas)} personas</small>` : ''}</span></button>`).join('');
-  document.getElementById('plano-sub').innerHTML = `De Cantoblanco a Villaverde y de la Zarzuela a Valdebebas. <b>${REC.length} recintos</b> y <b>más de ${miles(Math.floor(REC.reduce((s, r) => s + (r.personas || 0), 0) / 1e5) * 1e5)} personas</b> en eventos con proyecto de M2F.`;
+  document.getElementById('plano-sub').innerHTML = `De Cantoblanco a Villaverde y de la Zarzuela a Valdebebas. <b>${REC.length} recintos</b> y <b>más de ${miles(TOTAL)} personas</b> en eventos con proyecto de M2F.`;
   /* si una etiqueta a la derecha de su punto se sale del panel, pasa al lado izquierdo */
   function encajarEtiquetas(){
     const lim = mapa.closest('.plano').getBoundingClientRect().right - 12;
