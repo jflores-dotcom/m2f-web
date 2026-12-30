@@ -314,18 +314,6 @@ section{padding-bottom:clamp(64px,9vw,120px)}
 .ct-c{display:grid;justify-items:center;gap:14px;padding:clamp(56px,10vh,120px) 0 clamp(40px,6vh,72px);text-align:center}
 .ct-c p{text-align:center;font-size:clamp(22px,2.4vw,34px);line-height:1.3;hyphens:none}
 .ct-c p a{border-bottom:1.5px solid var(--tinta)}
-/* tu proyecto: situaciones, tras los proyectos */
-.casos{padding:clamp(28px,4vw,56px) var(--m) 0}
-.casos h2{margin:0 0 clamp(24px,3vw,40px);max-width:20ch;font-family:"Martian Mono",monospace;font-weight:500;font-stretch:87.5%;text-transform:uppercase;font-size:clamp(26px,3.4vw,48px);line-height:1.18;letter-spacing:-.02em}
-.casos ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(18px,2.4vw,36px)}
-.casos li{border-top:1.5px solid var(--tinta);padding:14px 0 0}
-.casos li b{display:block;font-weight:600;font-family:"Martian Mono",monospace;font-size:clamp(17px,1.4vw,20px);line-height:1.25;letter-spacing:-.01em;margin-bottom:12px}
-.casos li p{margin:0;text-align:left;hyphens:none;-webkit-hyphens:none;color:var(--gris);font-size:15px;line-height:1.5}
-.casos .otro{margin:clamp(28px,3.5vw,48px) 0 0;font-size:clamp(17px,1.5vw,20px)}
-.casos .otro a{color:inherit;text-decoration:none;border-bottom:1.5px solid var(--tinta)}
-.casos .otro a:hover{color:var(--aqua);border-color:var(--aqua)}
-@media(max-width:1000px){.casos ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(18px,2.4vw,36px)}}
-@media(max-width:600px){.casos ul{grid-template-columns:1fr}}
 @media(max-width:760px){.fila-cab p,.firma .t p{text-align:left;hyphens:none;-webkit-hyphens:none}
 /* el río y las carreteras no pasan por encima del texto */
 .mapa svg{overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 9%);mask-image:linear-gradient(transparent,#000 9%)}}
@@ -385,7 +373,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 
 <header class="top">
   <a href="#inicio" aria-label="M2F Advisors, inicio"><img src="img/logo-m2f-dark.png" alt="M2F Advisors"></a>
-  <nav class="rot"><a href="#proyectos">Proyectos</a><a href="#tu-proyecto">Tu proyecto</a><a href="#firma">La firma</a><a href="#contacto">Contacto</a></nav>
+  <nav class="rot"><a href="#proyectos">Proyectos</a><a href="#firma">La firma</a><a href="#contacto">Contacto</a></nav>
 </header>
 
 <main>
@@ -404,20 +392,6 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
   <div class="rueda" id="carril" tabindex="0" role="region" aria-roledescription="carrusel" aria-label="Proyectos"><div></div></div>
   <div class="pie-fila"><div class="rec-dib" id="rec-dib" aria-hidden="true"></div><div class="pie-rueda" id="pie" aria-live="polite"></div><div class="rec-dat" id="rec-dat"></div></div>
   <div class="progreso" aria-hidden="true"><i id="barra"></i></div>
-</section>
-
-<section id="tu-proyecto">
-  <div class="seccion rot"><b>Tu proyecto</b><i></i></div>
-  <div class="casos">
-    <h2>Cuéntanos qué tienes entre manos.</h2>
-    <ul>
-      <li><b>Un evento o un festival</b><p>Grande o pequeño, en un recinto o en la calle. Preparamos el proyecto de actividad y el plan de autoprotección, y lo tramitamos hasta tener la licencia.</p></li>
-      <li><b>Un local, un restaurante o un teatro</b><p>Si abres, cambias de actividad o reformas, te decimos qué licencia necesitas y la conseguimos.</p></li>
-      <li><b>Un recinto o un espacio para eventos</b><p>Dejamos el espacio preparado y documentado para que cada evento que entre lo tenga más fácil.</p></li>
-      <li><b>Un edificio o una promoción</b><p>Licencias de obra y de actividad, y dirección facultativa.</p></li>
-    </ul>
-    <p class="otro">¿No sabes en cuál encaja lo tuyo? <a href="#contacto">Escríbenos igualmente.</a></p>
-  </div>
 </section>
 
 <section id="personas">
