@@ -252,6 +252,32 @@ section{padding-bottom:clamp(64px,9vw,120px)}
 .flota img{width:100%;height:100%;object-fit:cover}
 @media(hover:none){.flota{display:none}}
 
+/* más allá de Madrid: España y una línea a cada ciudad */
+.fuera{position:relative;background:var(--tinta);color:#fff;overflow:hidden;display:grid;grid-template-columns:minmax(260px,1fr) minmax(0,auto);gap:clamp(20px,3.5vw,56px);padding:clamp(22px,3vh,44px) clamp(20px,3.5vw,56px) clamp(22px,3vh,44px) var(--m)}
+.fuera-txt{display:grid;gap:clamp(12px,1.8vh,20px);align-content:start;max-width:34ch}
+.fuera h2{margin:0;font-family:"Martian Mono",monospace;font-weight:500;font-size:clamp(40px,min(5.6vw,9vh),104px);line-height:.92;letter-spacing:-.04em}
+.fuera p{margin:0;color:rgba(255,255,255,.72);font-size:clamp(15px,1.25vw,18px);line-height:1.5;text-align:left;hyphens:none;-webkit-hyphens:none}
+.esp{position:relative;aspect-ratio:1090/800;height:min(calc(100svh - var(--cab) - 130px),calc(60vw * .734),760px)}
+.esp svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.esp path{stroke-linejoin:round;stroke-linecap:round}
+.esp .costa{fill:none;stroke:#3E9C99;stroke-width:7}
+.esp .tierra{fill:#1B363D;stroke:#1B363D;stroke-width:4}
+.esp .reg{fill:none;stroke:rgba(255,255,255,.13);stroke-width:1.2}
+.esp .arco{fill:none;stroke:#6FD0CC;stroke-width:3;stroke-dasharray:1;stroke-dashoffset:var(--o,0);transition:stroke-dashoffset 1.1s cubic-bezier(.3,.6,.2,1) var(--d,0s)}
+.ciu{position:absolute;width:0;height:0}
+.ciu i{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#6FD0CC;box-shadow:0 0 0 3px var(--tinta)}
+.ciu.casa i{background:#fff;width:14px;height:14px;margin:-7px 0 0 -7px}
+.ciu b{position:absolute;left:14px;top:0;transform:translateY(-50%);white-space:nowrap;font-family:"Martian Mono",monospace;font-weight:500;font-size:clamp(12px,1.05vw,15px);text-shadow:0 0 5px var(--tinta),0 0 5px var(--tinta),0 0 2px var(--tinta)}
+.ciu.izq b{left:auto;right:14px}
+.ciu.baj b{left:4px;top:20px}
+.ciu.sub b{left:4px;top:-20px}
+.ciu i,.ciu b{opacity:var(--v,1);transition:opacity .5s var(--d,0s)}
+.osm{position:absolute;right:12px;bottom:8px;font-size:10.5px;color:rgba(255,255,255,.5)}
+@media(max-width:760px){.fuera{grid-template-columns:minmax(0,1fr);padding:28px var(--m) 34px}.esp{height:auto;width:100%}
+.ciu b{font-size:11px}.ciu i{width:8px;height:8px;margin:-4px 0 0 -4px}
+.ciu.m-sub b{left:auto;right:-14px;top:-15px}.ciu.m-baj b{left:auto;right:-34px;top:16px}}
+@media(prefers-reduced-motion:reduce){.esp .arco,.ciu i,.ciu b{transition:none}}
+
 /* la firma */
 .firma{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,90px);padding:clamp(28px,4vw,56px) var(--m) 0}
 .firma .t{font-size:clamp(17px,1.5vw,20px);line-height:1.55}
@@ -392,8 +418,6 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
     <p class="num" id="num" aria-label="Más de 3.400.000">+3.400.000</p>
     <p class="lema">personas han pasado por eventos con proyecto de M2F en Madrid.</p>
     <div class="cuadros" id="cuadros" aria-hidden="true"></div>
-    <div class="ley" id="ley"></div>
-    <p class="nota">Cada cuadrado, 100.000 personas. Asistentes a cada evento según la organización.</p>
   </div>
 </section>
 
@@ -410,12 +434,23 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
   </div>
 </section>
 
+<section id="mas-alla">
+  <div class="seccion rot"><b>Más allá de Madrid</b><i></i></div>
+  <div class="fuera">
+    <div class="fuera-txt">
+      <h2>Y más allá.</h2>
+      <p>De Logroño a Málaga y de Barcelona a Formentera. El mismo equipo, el mismo método y un interlocutor directo, allí donde se celebre el evento.</p>
+    </div>
+    <div class="esp" id="esp" role="img" aria-label="Mapa de España con líneas desde Madrid a Logroño, Barcelona, Valencia, Mallorca, Ibiza, Formentera y Málaga"></div>
+    <small class="osm">© colaboradores de OpenStreetMap</small>
+  </div>
+</section>
+
 <section id="firma">
   <div class="seccion rot"><b>La firma</b><i></i></div>
   <div class="firma">
     <div class="t">
-      <p>M2F Advisors es una asesoría técnica de Madrid. Redacta los proyectos, los planes de autoprotección y la documentación que exigen las administraciones para autorizar un evento, un recinto temporal o un establecimiento, y la tramita hasta obtener la licencia.</p>
-      <p>Trabaja para promotores de eventos, operadores de espacios, promotoras inmobiliarias e instituciones.</p>
+      <p>Nacimos en Madrid, el mercado más exigente del país, y trabajamos en toda España. M2F Advisors es una firma de ingeniería y consultoría técnica especializada en la planificación, la legalización y la dirección técnica de grandes eventos, instalaciones temporales y recintos de pública concurrencia, con equipo propio y un interlocutor directo para el promotor de principio a fin.</p>
     </div>
     <ul>
       <li>Proyectos de actividad</li>
@@ -443,6 +478,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
 <script src="datos.js?v=1798460000"></script>
 <script src="mapa.js?v=1796826000"></script>
 <script src="recintos.js?v=1796826000"></script>
+<script src="espana.js?v=1798640000"></script>
 <script>
 {
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -552,7 +588,7 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
   const FASES = [['Estrategia de tramitación'], ['Análisis y viabilidad'], ['Coordinación sectorial'], ['Redacción y seguimiento del proyecto'], ['Relación institucional'], ['Licencias'], ['Dirección facultativa'], ['Funcionamiento']];
   /* La firma: texto de M2F (quiénes somos), sin nombrar eventos ni el año de fundación */
   const FIRMA = [
-    'Madrid es nuestro terreno. M2F Advisors es una firma de ingeniería y consultoría técnica especializada en la planificación, la legalización y la dirección técnica de grandes eventos, instalaciones temporales y recintos de pública concurrencia, con equipo propio y un interlocutor directo para el promotor de principio a fin.'
+    'Nacimos en Madrid, el mercado más exigente del país, y trabajamos en toda España. M2F Advisors es una firma de ingeniería y consultoría técnica especializada en la planificación, la legalización y la dirección técnica de grandes eventos, instalaciones temporales y recintos de pública concurrencia, con equipo propio y un interlocutor directo para el promotor de principio a fin.'
   ];
   const IDEAS = {a: 'Con una idea, escríbenos a ', b: '¿Tienes una idea? Escríbenos a ', c: 'Si tienes una idea, escríbenos a ', d: 'Cuéntanos tu idea en '};
   const IDEA = IDEAS.b;
@@ -685,7 +721,6 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
   const cuadros = document.getElementById('cuadros');
   cuadros.style.gridTemplateColumns = innerWidth > 760 ? `repeat(${NC}, minmax(0,1fr))` : '';
   cuadros.innerHTML = reparto.map(x => `<i style="--c:${COL[x.i] || 'var(--linea)'}"></i>`.repeat(x.n)).join('');
-  document.getElementById('ley').innerHTML = REC.filter((r, i) => reparto[i].n).map((r, i) => `<span style="--c:${COL[i]}">${esc(r.nombre)}</span>`).join('');
   const num = document.getElementById('num'), META = Math.floor(TOTAL / CIEN) * CIEN;
   num.textContent = '+' + miles(META); num.setAttribute('aria-label', 'Más de ' + miles(META) + ' personas');
   if (!quieto && 'IntersectionObserver' in window) {
@@ -740,6 +775,20 @@ html[data-portada="eventos"] .portada h1:not(:has(>span)){visibility:hidden} /* 
     if (r) fijo = r.k;
     if (i !== activa) saltar(i); else if (r) { encender([r.k]); listar([r], i); verRecinto([r], P[i]); }
   });
+
+  /* más allá de Madrid: las líneas salen de Madrid y cada ciudad aparece cuando llega la suya, una sola vez */
+  const esp = document.getElementById('esp'), ex = lo => (lo + 9.45) * Math.cos(40 * Math.PI / 180) * 100, ey = la => (43.95 - la) * 100;
+  const CIUDADES = [['Logroño', -2.445, 42.466, 'sub'], ['Barcelona', 2.173, 41.385, 'm-sub'], ['Valencia', -.376, 39.47, 'izq'], ['Mallorca', 2.75, 39.62, 'm-sub'], ['Ibiza', 1.42, 38.98, 'izq'], ['Formentera', 1.45, 38.70, 'baj m-baj'], ['Málaga', -4.42, 36.72, '']];
+  const MX = ex(-3.703), MY = ey(40.417), pt = (lo, la) => `left:${(ex(lo) / 10.9).toFixed(2)}%;top:${(ey(la) / 8).toFixed(2)}%`;
+  esp.innerHTML = `<svg viewBox="0 0 1090 800" aria-hidden="true"><path class="costa" d="${M2F.espana}"/><path class="tierra" d="${M2F.espana}"/><path class="reg" d="${M2F.espana}"/>` +
+    CIUDADES.map(([n, lo, la], i) => { const x = ex(lo), y = ey(la), l = Math.hypot(x - MX, y - MY), v = Math.abs(x - MX) < 130;
+      return `<path class="arco" pathLength="1" style="--d:${i * .16}s" d="M${MX.toFixed(0)} ${MY.toFixed(0)}Q${((MX + x) / 2 - (v ? l * .14 : 0)).toFixed(0)} ${((MY + y) / 2 - (v ? 0 : l * .2)).toFixed(0)} ${x.toFixed(0)} ${y.toFixed(0)}"/>`; }).join('') + '</svg>' +
+    `<span class="ciu casa izq" style="${pt(-3.703, 40.417)};--v:1"><i></i><b>Madrid</b></span>` +
+    CIUDADES.map(([n, lo, la, c], i) => `<span class="ciu ${c}" style="${pt(lo, la)};--d:${(i * .16 + .8).toFixed(2)}s"><i></i><b>${n}</b></span>`).join('');
+  if (!quieto && 'IntersectionObserver' in window) {
+    esp.style.setProperty('--o', 1); esp.style.setProperty('--v', 0);
+    new IntersectionObserver((es, ob) => { if (!es[0].isIntersecting) return; ob.disconnect(); esp.style.setProperty('--o', 0); esp.style.setProperty('--v', 1); }, {threshold: .4}).observe(esp);
+  }
 
 }
 </script>
