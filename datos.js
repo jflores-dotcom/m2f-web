@@ -3,7 +3,7 @@
 window.M2F = {
   proyectos: [
     { id:"skymas", nombre:"SkyMas", ano:2026, tipo:"Espectáculo de drones", lugar:"Hipódromo de la Zarzuela", fecha:"19 a 23 de diciembre", promotor:"", codigo:"", img:"img/skymas.jpg", personas:21980, fotos:["img/skymas.jpg"] },
-    { id:"mago-yunke", nombre:"Mago Yunke, Hangar 52", ano:2026, tipo:"Espectáculo de magia", lugar:"La Vaguada", promotor:"", codigo:"", img:"img/mago-yunke.jpg", nota:"unas 500 personas al día durante tres meses", cifra:"Unas 500 personas al día", fotos:["img/mago-yunke.jpg"] },
+    { id:"mago-yunke", nombre:"Mago Yunke, Hangar 52", ano:2026, tipo:"Espectáculo de magia", lugar:"La Vaguada", promotor:"", codigo:"", img:"img/mago-yunke.jpg", fotos:["img/mago-yunke.jpg"] },
     { id:"bernabeu-sky", nombre:"Bernabéu Skywalk, Cirque du Soleil", ano:2026, tipo:"Azotea y experiencia inmersiva", lugar:"Estadio Santiago Bernabéu", fecha:"13 de noviembre de 2026 a 10 de enero de 2027", promotor:"", codigo:"", img:"img/bernabeu-sky.jpg", cifra:"Unas 500 personas al día", fotos:["img/bernabeu-sky.jpg"] },
     { id:"shakira", nombre:"Shakira, Residencia Europea", ano:2026, tipo:"Residencia de conciertos",
       lugar:"Iberdrola Music, Villaverde", promotor:"Live Nation", codigo:"SK_0026", img:"img/shakira.jpg",
@@ -40,7 +40,7 @@ window.M2F = {
    UAM: festivales del campus de Cantoblanco, 45.000 (3 eventos).
    Parque Juan Carlos I: Water Lantern Festival, 9.200 personas en 2 jornadas.
    Hipódromo de la Zarzuela: 29.340 en los dos shows de drones (SkyMas 21.980, DroneArt 7.360), cifras de M2F.
-   La Vaguada (Mago Yunke): unas 500 personas al día durante tres meses, sin total. Universidad Nebrija: sin cifra. */
+   La Vaguada (Mago Yunke): sin cifra, por decisión de M2F. Universidad Nebrija: sin cifra. */
 window.M2F.recintos = [
   { k:"cibeles", corto:"Cibeles y Plaza de Lima", lat:40.4193, lon:-3.6930, nombre:"Cibeles y Plaza de Lima", proyectos:["Visita Papal a Madrid"], personas:1850000 },
   { k:"iberdrola", corto:"Iberdrola Music", lat:40.3291, lon:-3.7124, nombre:"Iberdrola Music", proyectos:["Shakira","Mad Cool Festival","Coca-Cola Music Experience","My Chemical Romance","125 aniversario de Iberdrola","RBF"], personas:1136000 },
