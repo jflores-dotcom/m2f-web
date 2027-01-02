@@ -4,7 +4,7 @@ window.M2F = {
   proyectos: [
     { id:"skymas", nombre:"SkyMas", ano:2026, tipo:"Espectáculo de drones", lugar:"Hipódromo de la Zarzuela", fecha:"19 a 23 de diciembre", promotor:"", codigo:"", img:"img/skymas.jpg", personas:21980, fotos:["img/skymas.jpg"] },
     { id:"mago-yunke", nombre:"Mago Yunke, Hangar 52", ano:2026, tipo:"Espectáculo de magia", lugar:"La Vaguada", promotor:"", codigo:"", img:"img/mago-yunke.jpg", fotos:["img/mago-yunke.jpg"] },
-    { id:"bernabeu-sky", nombre:"Bernabéu Skywalk, Cirque du Soleil", ano:2026, tipo:"Azotea y experiencia inmersiva", lugar:"Estadio Santiago Bernabéu", fecha:"13 de noviembre de 2026 a 10 de enero de 2027", promotor:"", codigo:"", img:"img/bernabeu-sky.jpg", cifra:"Unas 500 personas al día", fotos:["img/bernabeu-sky.jpg"] },
+    { id:"bernabeu-sky", nombre:"Bernabéu Skywalk, Cirque du Soleil", ano:2026, tipo:"Azotea y experiencia inmersiva", lugar:"Estadio Santiago Bernabéu", fecha:"13 de noviembre de 2026 a 10 de enero de 2027", promotor:"", codigo:"", img:"img/bernabeu-sky.jpg", fotos:["img/bernabeu-sky.jpg"] },
     { id:"shakira", nombre:"Shakira, Residencia Europea", ano:2026, tipo:"Residencia de conciertos",
       lugar:"Iberdrola Music, Villaverde", promotor:"Live Nation", codigo:"SK_0026", img:"img/shakira.jpg",
       personas:750000, nota:"ciclo de conciertos", ficha:true, fotos:["img/shakira.jpg"] },
@@ -35,7 +35,7 @@ window.M2F = {
    Iberdrola Music: Shakira 750.000, Mad Cool Festival 250.000, My Chemical Romance 38.000, 125 aniversario de Iberdrola
    30.000, Coca-Cola Music Experience 28.000 (2 jornadas); RBF 2025 >40.000 (vozpopuli.com).
    IFEMA–Valdebebas: MADRING 352.618 (nota oficial, 4 jornadas). Camelphat sin cifra.
-   Bernabéu: Encuentro diocesano de la Visita Papal, +80.000 (dossier M2F). Skywalk: unas 500 al día (cifra de M2F);
+   Bernabéu: Encuentro diocesano de la Visita Papal, +80.000 (dossier M2F). Skywalk: sin cifra, por decisión de M2F;
    fechas de bernabeuskybycirquedusoleil.com.
    UAM: festivales del campus de Cantoblanco, 45.000 (3 eventos).
    Parque Juan Carlos I: Water Lantern Festival, 9.200 personas en 2 jornadas.
